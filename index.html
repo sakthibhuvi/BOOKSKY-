@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOKSKY</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playwrite+GB+S:ital,wght@0,100..400;1,100..400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="bhu.css">
+</head>
+<body>
+<div class="navbar">
+    <h1>BookSky</h1>
+</div>
+<div class="container">
+    <div class="bookcontainer">
+        <h1>Abdul kalam</h1>
+        <h3>Wings of fire</h3>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquid perferendis vitae tempore dignissimos possimus porro?</p>
+        <button onclick="deletebook(event)" >delete</button>
+    </div>
+</div>
+<div class="addbutton"> <button>+
+</button></div>
+<div class="overlay"></div>
+<div class="popup">
+    <h3>ADD YOUR BOOK</h3>
+    <form>
+    <input type="text" placeholder="Book name" id="book-name-input">
+    <input type="text" placeholder="author name" id="book-author-input">
+    <textarea placeholder="short description" id="description-input"></textarea>
+    <button id="add-book">ADD</button>
+    <button id="cancel-book">CANCEL</button>
+    </form>
+    
+</div>
+
+    <script src="bhu.js"></script>
+</body>
+</html>
